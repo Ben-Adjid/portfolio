@@ -859,6 +859,18 @@ section {
     background: linear-gradient(135deg, #3b82f6, #1e3a8a);
 }
 
+.c7 {
+    background: linear-gradient(135deg, #ec4899, #9d174d);
+}
+
+.c8 {
+    background: linear-gradient(135deg, #14b8a6, #0f766e);
+}
+
+.c9 {
+    background: linear-gradient(135deg, #6366f1, #312e81);
+}
+
 .project-body {
     padding: 1.6rem;
     display: flex;
