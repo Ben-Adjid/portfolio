@@ -871,6 +871,10 @@ section {
     background: linear-gradient(135deg, #6366f1, #312e81);
 }
 
+.c10 {
+    background: linear-gradient(135deg, #16a34a, #14532d);
+}
+
 .project-body {
     padding: 1.6rem;
     display: flex;
