@@ -294,11 +294,13 @@ section {
     gap: 3rem;
     overflow: hidden;
     background:
-        linear-gradient(rgba(8, 27, 41, 0.78), rgba(8, 27, 41, 0.9)), url("bg.png") no-repeat center / cover;
+        radial-gradient(ellipse at 72% 45%, rgba(0, 229, 255, 0.16), transparent 55%),
+        radial-gradient(ellipse at 10% 95%, rgba(124, 58, 237, 0.18), transparent 50%),
+        #081b29;
 }
 
 [data-theme="light"] .home {
-    background: linear-gradient(rgba(244, 247, 251, 0.9), rgba(244, 247, 251, 0.96)), url("bg.png") no-repeat center / cover;
+    background: radial-gradient(ellipse at 72% 45%, rgba(0, 163, 204, 0.14), transparent 55%), #f4f7fb;
 }
 
 .blob {
@@ -877,6 +879,14 @@ section {
 
 .c11 {
     background: linear-gradient(135deg, #f59e0b, #b45309);
+}
+
+.c12 {
+    background: linear-gradient(135deg, #0891b2, #164e63);
+}
+
+.c13 {
+    background: linear-gradient(135deg, #7c3aed, #3b0764);
 }
 
 .project-body {
